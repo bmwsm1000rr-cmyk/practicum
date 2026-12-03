@@ -10,7 +10,7 @@ A set of small, standalone C++ programs written while learning programming funda
 | `infun.cpp` | String operations and common functions from `<cmath>` |
 | `enum.cpp` | Scoped enum, struct initialization, and switch-based option names |
 | `Cerr.cpp` | Throws and catches `std::domain_error` for division by zero |
-| `lab5_comb_sort.cpp` | Vectors, user input, and comb sort |
+| `lab5_comb_sort.cpp` | Rejects non-positive sizes, fills a vector with random integers from 0 to 100, and sorts it with comb sort |
 
 ## Build and run
 
