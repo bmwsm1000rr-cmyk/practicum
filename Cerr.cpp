@@ -1,26 +1,25 @@
 #include <iostream>
-#include <string>
+#include <stdexcept>
 
-using namespace std;
-
-void divide(float a, float b)
+float divide(float numerator, float denominator)
 {
-    if (b == 0)
-        throw 1;
-    else
-        cout << (a / b);
+    if (denominator == 0.0f)
+    {
+        throw std::domain_error("divisor must not be zero");
+    }
+
+    return numerator / denominator;
 }
 
 int main()
 {
     try
     {
-        divide(5.2f, 0.0f);
+        std::cout << divide(5.2f, 0.0f) << '\n';
     }
-    catch (int err)
+    catch (const std::domain_error &error)
     {
-        if (err == 1)
-            cout << "Error 1" << endl;
+        std::cerr << "Division failed: " << error.what() << '\n';
     }
 
     return 0;
