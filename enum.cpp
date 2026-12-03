@@ -1,8 +1,7 @@
 #include <iostream>
 #include <string>
-using namespace std;
 
-enum Options
+enum class Options
 {
     open = 4,
     close,
@@ -13,23 +12,34 @@ enum Options
 struct File
 {
     float weight;
-    string name;
+    std::string name;
     Options options;
 };
 
+std::string optionName(Options option)
+{
+    switch (option)
+    {
+    case Options::open:
+        return "open";
+    case Options::close:
+        return "close";
+    case Options::wait:
+        return "wait";
+    case Options::del:
+        return "delete";
+    }
+
+    return "unknown";
+}
+
 int main()
 {
+    const File file{1.5f, "text.txt", Options::open};
 
-    File my_file;
-    my_file.weight = 1.5f;
-    my_file.name = "text.txt";
-    my_file.options = Options::open;
+    std::cout << "File: " << file.name << '\n'
+              << "Weight: " << file.weight << '\n'
+              << "Option: " << optionName(file.options) << '\n';
 
-    cout << my_file.options << endl;
-
-    if (my_file.options == Options::close)
-        cout << "File is closed";
-    else
-        cout << "File is open";
     return 0;
 }
