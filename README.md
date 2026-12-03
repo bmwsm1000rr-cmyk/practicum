@@ -6,7 +6,7 @@ A set of small, standalone C++ programs written while learning programming funda
 
 | File | Topics |
 | --- | --- |
-| `print.cpp` | Console input and output, functions, and strings |
+| `print.cpp` | Reads and prints a full line; introduces functions and strings |
 | `infun.cpp` | String operations and common functions from `<cmath>` |
 | `enum.cpp` | Enums, structs, and basic branching |
 | `Cerr.cpp` | Exceptions and basic error handling |
