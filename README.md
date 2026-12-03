@@ -14,6 +14,13 @@ A set of small, standalone C++ programs written while learning programming funda
 
 ## Build and run
 
+The `print.cpp` exercise reads the full input line, including spaces:
+
+```text
+Введите текст: Ada Lovelace
+Ada Lovelace
+```
+
 For example, compile the comb sort exercise with GCC:
 
 ```sh
