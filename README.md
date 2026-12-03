@@ -1,23 +1,24 @@
-# C++ Coursework & Fundamentals
+# C++ Coursework
 
-A collection of small C++ exercises written while learning programming fundamentals.
+A set of small, standalone C++ programs written while learning programming fundamentals. Each source file has its own `main()` and should be compiled separately; there is no shared build system.
 
-## Topics
+## Exercise index
 
-- Functions, console input, and output
-- Strings and standard-library utilities
-- Enums, structs, and exception handling
-- Comb sort, with randomized input and before/after output
+| File | Topics |
+| --- | --- |
+| `print.cpp` | Console input and output, functions, and strings |
+| `infun.cpp` | String operations and common functions from `<cmath>` |
+| `enum.cpp` | Enums, structs, and basic branching |
+| `Cerr.cpp` | Exceptions and basic error handling |
+| `lab5_comb_sort.cpp` | Vectors, user input, and comb sort |
 
-## Example: comb sort
+## Build and run
 
-`lab5_comb_sort.cpp` fills a vector with random integers, sorts it with comb sort, then prints the values before and after sorting.
-
-Compile with a C++ compiler such as GCC:
+For example, compile the comb sort exercise with GCC:
 
 ```sh
 g++ -std=c++17 lab5_comb_sort.cpp -o comb_sort
 ./comb_sort
 ```
 
-These files are standalone learning exercises; the repository does not use a shared build system.
+On Windows PowerShell, run the generated program with `.\comb_sort.exe`. The exercises are independent and can be compiled one at a time with the same pattern.
