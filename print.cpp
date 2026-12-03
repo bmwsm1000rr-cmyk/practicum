@@ -1,17 +1,22 @@
 #include <iostream>
 #include <string>
-using namespace std;
 
-void print(string text)
+void print(const std::string &text)
 {
-    cout << text << endl;
+    std::cout << text << '\n';
 }
 
 int main()
 {
-    string a;
-    cout << "введите текст" << endl;
-    cin >> a;
-    print(a);
+    std::string text;
+    std::cout << "Введите текст: ";
+
+    if (!std::getline(std::cin, text))
+    {
+        std::cerr << "Не удалось прочитать строку." << '\n';
+        return 1;
+    }
+
+    print(text);
     return 0;
 }
