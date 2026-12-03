@@ -1,23 +1,31 @@
+#include <cmath>
 #include <iostream>
 #include <string>
-#include <cstring>
-#include <cmath>
-using namespace std;
-//c++ back functions
+
 int main()
 {
+    std::string text = "Hello";
+    const std::string suffix = "World";
 
-    string str1 = "Hello";
-    string str2 = "World";
+    text.append(suffix);
+    std::cout << "append: " << text << '\n';
 
-    str1.append(str2);
-    str1.pop_back();
-    str1.push_back('!');
-    str1.resize(5);
-    cout << str1 << str1.length() << endl;
-    cout << pow(2, 3) << endl;
-    cout << abs(-3) << endl;
-    cout << cos(1) << endl;
-    cout << ceil(1.08f) << floor(1.99f) << round(1.45) << endl;
+    text.pop_back();
+    std::cout << "pop_back: " << text << '\n';
+
+    text.push_back('!');
+    std::cout << "push_back: " << text << '\n';
+
+    text.resize(5);
+    std::cout << "resize(5): " << text << '\n';
+
+    std::cout << "length: " << text.length() << '\n';
+    std::cout << "pow(2, 3): " << std::pow(2, 3) << '\n';
+    std::cout << "abs(-3): " << std::abs(-3) << '\n';
+    std::cout << "cos(1 rad): " << std::cos(1.0) << '\n';
+    std::cout << "ceil(1.08): " << std::ceil(1.08) << '\n';
+    std::cout << "floor(1.99): " << std::floor(1.99) << '\n';
+    std::cout << "round(1.45): " << std::round(1.45) << '\n';
+
     return 0;
 }
