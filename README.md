@@ -8,7 +8,7 @@ A set of small, standalone C++ programs written while learning programming funda
 | --- | --- |
 | `print.cpp` | Reads and prints a full line; introduces functions and strings |
 | `infun.cpp` | String operations and common functions from `<cmath>` |
-| `enum.cpp` | Enums, structs, and basic branching |
+| `enum.cpp` | Scoped enum, struct initialization, and switch-based option names |
 | `Cerr.cpp` | Throws and catches `std::domain_error` for division by zero |
 | `lab5_comb_sort.cpp` | Vectors, user input, and comb sort |
 
